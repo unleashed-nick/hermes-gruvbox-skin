@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hermes TUI Skin Preview — Gruvbox Dark</title>
+  <style>
+    :root {
+      --bg0-hard:#1d2021; --bg0:#282828; --bg0-soft:#32302f; --bg1:#3c3836; --bg2:#504945; --bg3:#665c54; --bg4:#7c6f64; --gray:#928374;
+      --fg4:#a89984; --fg3:#bdae93; --fg2:#d5c4a1; --fg1:#ebdbb2; --fg0:#fbf1c7;
+      --red-dim:#cc241d; --red:#fb4934; --orange-dim:#d65d0e; --orange:#fe8019; --yellow-dim:#d79921; --yellow:#fabd2f;
+      --green-dim:#98971a; --green:#b8bb26; --aqua-dim:#689d6a; --aqua:#8ec07c; --blue-dim:#458588; --blue:#83a598; --purple-dim:#b16286; --purple:#d3869b;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: radial-gradient(circle at 20% 0%, #32302f 0, var(--bg0-hard) 32rem), var(--bg0-hard); color: var(--fg1); font: 15px/1.5 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; padding: 32px; }
+    .shell { max-width: 1180px; margin: 0 auto; border: 1px solid var(--bg3); border-radius: 18px; background: linear-gradient(180deg, rgba(40,40,40,.96), rgba(29,32,33,.98)); box-shadow: 0 28px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(251,241,199,.06); overflow: hidden; }
+    .topbar { display:flex; gap:8px; align-items:center; padding: 12px 16px; background: var(--bg0-soft); border-bottom:1px solid var(--bg2); color:var(--gray); }
+    .dot { width: 12px; height: 12px; border-radius: 999px; display:inline-block; } .red{background:var(--red)} .yellow{background:var(--yellow)} .green{background:var(--green)}
+    .title { margin-left: 10px; color: var(--fg3); }
+    .content { padding: 24px; display:grid; grid-template-columns: 1.15fr .85fr; gap: 24px; }
+    .banner, .panel { border:1px solid var(--bg3); border-radius: 14px; background: rgba(50,48,47,.68); box-shadow: inset 0 1px 0 rgba(251,241,199,.04); }
+    .banner { padding: 24px; }
+    pre.logo { color: var(--yellow); font-weight:800; line-height:1.05; margin:0 0 18px; font-size: clamp(12px, 1.5vw, 18px); }
+    .hero { border: 1px solid var(--bg2); border-radius: 12px; padding: 14px; background: var(--bg0-hard); color: var(--fg2); }
+    .accent { color: var(--orange); } .yellowText{color:var(--yellow)} .blueText{color:var(--blue)} .greenText{color:var(--green)} .pinkText{color:var(--purple)} .dim{color:var(--gray)}
+    .section-title { color: var(--yellow); margin: 20px 0 10px; font-weight: 700; }
+    .tools { display:flex; flex-wrap:wrap; gap: 8px; } .chip { border:1px solid var(--bg2); background: var(--bg0); color: var(--fg2); border-radius: 999px; padding: 4px 9px; } .chip strong{ color: var(--blue); }
+    .chat { padding: 18px; }
+    .message { border-left:3px solid var(--yellow-dim); padding: 12px 14px; background: var(--bg0); border-radius: 0 10px 10px 0; margin-bottom: 14px; }
+    .label { color: var(--yellow); font-weight: 800; } .tool { color: var(--blue); } .ok { color:var(--green); } .warn { color:var(--orange); } .error{color:var(--red)}
+    .completion { margin-top:16px; border:1px solid var(--bg2); border-radius:12px; overflow:hidden; } .row{display:grid; grid-template-columns: 1fr 180px;} .row div{padding:8px 12px;} .row.current{background:var(--bg1);} .row .meta{background:var(--bg0-soft); color:var(--gray);} .row.current .meta{background:var(--bg2); color:var(--fg1);} 
+    .palette { display:grid; grid-template-columns: repeat(3, 1fr); gap: 10px; } .swatch { border-radius: 10px; overflow:hidden; border:1px solid rgba(251,241,199,.1); background:var(--bg0); } .swatch div:first-child{height:42px;} .swatch div:last-child{padding:7px 8px; color:var(--fg3); font-size:12px;}
+    .status { grid-column: 1 / -1; border-top:1px solid var(--bg2); background:var(--bg0-hard); color:var(--fg3); padding: 10px 16px; display:flex; gap:14px; align-items:center; flex-wrap:wrap; } .status strong{color:var(--yellow)} .bar{height:8px;width:110px;background:var(--bg2);border-radius:999px;overflow:hidden}.bar span{display:block;width:38%;height:100%;background:var(--green)}
+    @media (max-width: 900px){ .content{grid-template-columns:1fr;} .palette{grid-template-columns:repeat(2,1fr);} }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <div class="topbar"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span><span class="title">Hermes --tui /skin gruvbox-dark-tars</span></div>
+    <section class="content">
+      <div class="banner">
+        <pre class="logo">████████╗ █████╗ ██████╗ ███████╗
+╚══██╔══╝██╔══██╗██╔══██╗██╔════╝
+   ██║   ███████║██████╔╝███████╗
+   ██║   ██╔══██║██╔══██╗╚════██║
+   ██║   ██║  ██║██║  ██║███████║
+   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝</pre>
+        <div class="hero">
+          <div class="dim">╭────────────────────────────────────╮</div>
+          <div class="yellowText">│ warm code                          │</div>
+          <div class="blueText">│ clear signal                       │</div>
+          <div class="greenText">│ steady tools                       │</div>
+          <div class="dim">├────────────────────────────────────┤</div>
+          <div class="accent">│ ▣ ▣ ▣ ▣ ▣ ▣ ▣                      │</div>
+          <div class="dim">│ systems nominal; humor set to 75%  │</div>
+          <div class="dim">╰────────────────────────────────────╯</div>
+        </div>
+        <div class="section-title">▾ Tools</div>
+        <div class="tools"><span class="chip"><strong>λ</strong> terminal</span><span class="chip"><strong>▤</strong> read_file</span><span class="chip"><strong>◎</strong> web</span><span class="chip"><strong>◆</strong> patch</span><span class="chip"><strong>▣</strong> delegate</span></div>
+      </div>
+      <div class="panel chat">
+        <div class="message"><span class="label">◆ TARS</span><br>Gruvbox Dark is online. Contrast is warm, restrained, and readable.</div>
+        <div><span class="tool">│ λ terminal</span> <span class="ok">completed</span> <span class="dim">skin validation</span></div>
+        <div><span class="tool">│ ◎ web_extract</span> <span class="warn">palette loaded</span> <span class="dim">Lospec, 27 colors</span></div>
+        <div class="completion"><div class="row current"><div>/skin gruvbox-dark-tars</div><div class="meta">activate skin</div></div><div class="row"><div>/indicator unicode</div><div class="meta">busy style</div></div><div class="row"><div>/details collapsed</div><div class="meta">layout</div></div></div>
+      </div>
+      <div class="panel" style="padding:18px; grid-column:1/-1;">
+        <div class="section-title" style="margin-top:0">Palette roles</div>
+        <div class="palette">
+          <div class="swatch"><div style="background:#1d2021"></div><div>#1d2021 base</div></div><div class="swatch"><div style="background:#282828"></div><div>#282828 surface</div></div><div class="swatch"><div style="background:#3c3836"></div><div>#3c3836 selected</div></div>
+          <div class="swatch"><div style="background:#fabd2f"></div><div>#fabd2f primary</div></div><div class="swatch"><div style="background:#fe8019"></div><div>#fe8019 warning/accent</div></div><div class="swatch"><div style="background:#83a598"></div><div>#83a598 labels</div></div>
+          <div class="swatch"><div style="background:#b8bb26"></div><div>#b8bb26 prompt/ok</div></div><div class="swatch"><div style="background:#fb4934"></div><div>#fb4934 errors</div></div><div class="swatch"><div style="background:#ebdbb2"></div><div>#ebdbb2 text</div></div>
+        </div>
+      </div>
+    </section>
+    <div class="status"><strong>◆ gpt-5.5</strong><span>42.0K/200K</span><div class="bar"><span></span></div><span class="dim">ready</span><span class="greenText">●</span><span>~/projects</span></div>
+  </main>
+</body>
+</html>

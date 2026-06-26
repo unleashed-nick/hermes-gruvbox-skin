@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;dominant-baseline:alphabetic}</style>
+<defs><filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000" flood-opacity="0.45"/></filter></defs>
+<rect x="0" y="0" width="1280" height="860" fill="#1d2021"/>
+<rect x="32" y="32" width="1216" height="796" fill="#282828" stroke="#665c54" rx="18"/>
+<rect x="32" y="32" width="1216" height="48" fill="#32302f" rx="18"/>
+<rect x="48" y="50" width="12" height="12" fill="#fb4934" rx="6"/>
+<rect x="68" y="50" width="12" height="12" fill="#fabd2f" rx="6"/>
+<rect x="88" y="50" width="12" height="12" fill="#b8bb26" rx="6"/>
+<text x="118" y="62" fill="#bdae93" font-size="15" font-weight="700" text-anchor="start">Hermes --tui /skin gruvbox-dark-tars</text>
+<rect x="56" y="104" width="548" height="294" fill="#32302f" stroke="#665c54" rx="14"/>
+<text x="84" y="146" fill="#fabd2f" font-size="23" font-weight="800" text-anchor="start">████████╗ █████╗ ██████╗ ███████╗</text>
+<text x="84" y="174" fill="#d79921" font-size="23" font-weight="800" text-anchor="start">╚══██╔══╝██╔══██╗██╔══██╗██╔════╝</text>
+<text x="84" y="202" fill="#fe8019" font-size="23" font-weight="800" text-anchor="start">   ██║   ███████║██████╔╝███████╗</text>
+<text x="84" y="230" fill="#bdae93" font-size="23" font-weight="800" text-anchor="start">   ██║   ██╔══██║██╔══██╗╚════██║</text>
+<text x="84" y="258" fill="#ebdbb2" font-size="23" font-weight="800" text-anchor="start">   ██║   ██║  ██║██║  ██║███████║</text>
+<text x="84" y="286" fill="#928374" font-size="23" font-weight="800" text-anchor="start">   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝</text>
+<rect x="84" y="314" width="348" height="58" fill="#1d2021" stroke="#504945" rx="10"/>
+<text x="102" y="340" fill="#fabd2f" font-size="15" font-weight="700" text-anchor="start">│ warm code                          │</text>
+<text x="102" y="362" fill="#83a598" font-size="15" font-weight="700" text-anchor="start">│ clear signal                       │</text>
+<rect x="628" y="104" width="596" height="294" fill="#32302f" stroke="#665c54" rx="14"/>
+<text x="656" y="146" fill="#fabd2f" font-size="18" font-weight="800" text-anchor="start">◆ TARS</text>
+<text x="656" y="182" fill="#ebdbb2" font-size="17" font-weight="500" text-anchor="start">Gruvbox Dark is online. Contrast is warm,</text>
+<text x="656" y="208" fill="#ebdbb2" font-size="17" font-weight="500" text-anchor="start">restrained, and readable.</text>
+<text x="656" y="256" fill="#83a598" font-size="16" font-weight="700" text-anchor="start">│ λ terminal</text>
+<text x="790" y="256" fill="#b8bb26" font-size="16" font-weight="700" text-anchor="start">completed</text>
+<text x="900" y="256" fill="#928374" font-size="16" font-weight="500" text-anchor="start">skin validation</text>
+<text x="656" y="286" fill="#83a598" font-size="16" font-weight="700" text-anchor="start">│ ◎ web_extract</text>
+<text x="812" y="286" fill="#fe8019" font-size="16" font-weight="700" text-anchor="start">palette loaded</text>
+<text x="960" y="286" fill="#928374" font-size="16" font-weight="500" text-anchor="start">Lospec, 27 colors</text>
+<rect x="656" y="318" width="516" height="42" fill="#3c3836" stroke="#504945" rx="10"/>
+<text x="676" y="345" fill="#ebdbb2" font-size="16" font-weight="700" text-anchor="start">/skin gruvbox-dark-tars</text>
+<text x="976" y="345" fill="#ebdbb2" font-size="16" font-weight="500" text-anchor="start">activate skin</text>
+<rect x="56" y="426" width="1168" height="230" fill="#32302f" stroke="#665c54" rx="14"/>
+<text x="84" y="464" fill="#fabd2f" font-size="18" font-weight="800" text-anchor="start">Palette roles</text>
+<rect x="84" y="492" width="318" height="36" fill="#1d2021" stroke="#504945" rx="8"/>
+<text x="96" y="516" fill="#fbf1c7" font-size="13" font-weight="700" text-anchor="start">#1d2021 base</text>
+<rect x="444" y="492" width="318" height="36" fill="#282828" stroke="#504945" rx="8"/>
+<text x="456" y="516" fill="#fbf1c7" font-size="13" font-weight="700" text-anchor="start">#282828 surface</text>
+<rect x="804" y="492" width="318" height="36" fill="#3c3836" stroke="#504945" rx="8"/>
+<text x="816" y="516" fill="#fbf1c7" font-size="13" font-weight="700" text-anchor="start">#3c3836 selected</text>
+<rect x="84" y="542" width="318" height="36" fill="#fabd2f" stroke="#504945" rx="8"/>
+<text x="96" y="566" fill="#1d2021" font-size="13" font-weight="700" text-anchor="start">#fabd2f primary</text>
+<rect x="444" y="542" width="318" height="36" fill="#fe8019" stroke="#504945" rx="8"/>
+<text x="456" y="566" fill="#fbf1c7" font-size="13" font-weight="700" text-anchor="start">#fe8019 accent</text>
+<rect x="804" y="542" width="318" height="36" fill="#83a598" stroke="#504945" rx="8"/>
+<text x="816" y="566" fill="#fbf1c7" font-size="13" font-weight="700" text-anchor="start">#83a598 labels</text>
+<rect x="84" y="592" width="318" height="36" fill="#b8bb26" stroke="#504945" rx="8"/>
+<text x="96" y="616" fill="#1d2021" font-size="13" font-weight="700" text-anchor="start">#b8bb26 prompt/ok</text>
+<rect x="444" y="592" width="318" height="36" fill="#fb4934" stroke="#504945" rx="8"/>
+<text x="456" y="616" fill="#fbf1c7" font-size="13" font-weight="700" text-anchor="start">#fb4934 errors</text>
+<rect x="804" y="592" width="318" height="36" fill="#ebdbb2" stroke="#504945" rx="8"/>
+<text x="816" y="616" fill="#1d2021" font-size="13" font-weight="700" text-anchor="start">#ebdbb2 text</text>
+<rect x="32" y="780" width="1216" height="48" fill="#1d2021"/>
+<text x="58" y="810" fill="#fabd2f" font-size="18" font-weight="800" text-anchor="start">◆ gpt-5.5</text>
+<text x="176" y="810" fill="#bdae93" font-size="16" font-weight="500" text-anchor="start">42.0K/200K · ready · ~/projects</text>
+</svg>
