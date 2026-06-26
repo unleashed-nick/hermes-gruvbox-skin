@@ -1,0 +1,45 @@
+name: gruvbox-dark-hermes
+description: Gruvbox Dark colors for the original Hermes skin — only color tokens changed; branding, art, spinner, tool glyphs, and layout inherit default.
+
+# Palette source: https://lospec.com/palette-list/gruvbox-dark
+# Intent: community-friendly Gruvbox Dark colorway that preserves the original Hermes skin structure.
+# This file intentionally defines only `colors` so every non-color element inherits from `default`.
+colors:
+  # Banner / primary chrome
+  banner_border: "#665c54"
+  banner_title: "#fabd2f"
+  banner_accent: "#fe8019"
+  banner_dim: "#928374"
+  banner_text: "#ebdbb2"
+
+  # General CLI/TUI UI colors
+  ui_accent: "#fabd2f"
+  ui_label: "#d79921"
+  ui_ok: "#b8bb26"
+  ui_error: "#fb4934"
+  ui_warn: "#fe8019"
+
+  # Prompt / input / response
+  prompt: "#ebdbb2"
+  input_rule: "#504945"
+  response_border: "#fabd2f"
+
+  # Session/status surfaces
+  session_label: "#d79921"
+  session_border: "#7c6f64"
+  status_bar_bg: "#1d2021"
+  status_bar_text: "#ebdbb2"
+  status_bar_strong: "#fabd2f"
+  status_bar_dim: "#928374"
+  status_bar_good: "#b8bb26"
+  status_bar_warn: "#d79921"
+  status_bar_bad: "#fe8019"
+  status_bar_critical: "#fb4934"
+  voice_status_bg: "#282828"
+
+  # TUI completion / overlay / selection surfaces
+  completion_menu_bg: "#282828"
+  completion_menu_current_bg: "#3c3836"
+  completion_menu_meta_bg: "#32302f"
+  completion_menu_meta_current_bg: "#504945"
+  selection_bg: "#504945"

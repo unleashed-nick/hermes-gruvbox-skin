@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="930" viewBox="0 0 1280 930">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;dominant-baseline:alphabetic}</style>
+<rect x="0" y="0" width="1280" height="930" fill="#1d2021"/>
+<rect x="32" y="32" width="1216" height="866" fill="#282828" stroke="#665c54" rx="18"/>
+<rect x="32" y="32" width="1216" height="48" fill="#32302f" rx="18"/>
+<rect x="48" y="50" width="12" height="12" fill="#fb4934" rx="6"/>
+<rect x="68" y="50" width="12" height="12" fill="#fabd2f" rx="6"/>
+<rect x="88" y="50" width="12" height="12" fill="#b8bb26" rx="6"/>
+<text x="118" y="62" fill="#bdae93" font-size="15" font-weight="700" text-anchor="start">Hermes --tui /skin gruvbox-dark-hermes</text>
+<text x="640" y="126" fill="#fabd2f" font-size="13" font-weight="800" text-anchor="middle">██╗  ██╗███████╗██████╗ ███╗   ███╗███████╗███████╗       █████╗  ██████╗ ███████╗███╗   ██╗████████╗</text>
+<text x="640" y="150" fill="#fabd2f" font-size="13" font-weight="800" text-anchor="middle">██║  ██║██╔════╝██╔══██╗████╗ ████║██╔════╝██╔════╝      ██╔══██╗██╔════╝ ██╔════╝████╗  ██║╚══██╔══╝</text>
+<text x="640" y="174" fill="#fabd2f" font-size="13" font-weight="800" text-anchor="middle">███████║█████╗  ██████╔╝██╔████╔██║█████╗  ███████╗█████╗███████║██║  ███╗█████╗  ██╔██╗ ██║   ██║</text>
+<text x="640" y="198" fill="#fabd2f" font-size="13" font-weight="800" text-anchor="middle">██╔══██║██╔══╝  ██╔══██╗██║╚██╔╝██║██╔══╝  ╚════██║╚════╝██╔══██║██║   ██║██╔══╝  ██║╚██╗██║   ██║</text>
+<text x="640" y="222" fill="#fabd2f" font-size="13" font-weight="800" text-anchor="middle">██║  ██║███████╗██║  ██║██║ ╚═╝ ██║███████╗███████║      ██║  ██║╚██████╔╝███████╗██║ ╚████║   ██║</text>
+<text x="640" y="246" fill="#fabd2f" font-size="13" font-weight="800" text-anchor="middle">╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚══════╝      ╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═══╝   ╚═╝</text>
+<text x="640" y="280" fill="#928374" font-size="16" font-weight="700" text-anchor="middle">⚕ Nous Research · Messenger of the Digital Gods</text>
+<rect x="56" y="300" width="1168" height="305" fill="#282828" stroke="#665c54" rx="14"/>
+<text x="110" y="354" fill="#fabd2f" font-size="16" font-weight="800" text-anchor="start">⠀⠀⠀⠀⠀⠀⢀⣠⣴⣾⣿⣿⣇⠸⣿⣿⠇⣸⣿⣿⣷⣦⣄⡀⠀⠀⠀⠀⠀⠀</text>
+<text x="110" y="384" fill="#fe8019" font-size="16" font-weight="800" text-anchor="start">⠀⢀⣠⣴⣶⠿⠋⣩⡿⣿⡿⠻⣿⡇⢠⡄⢸⣿⠟⢿⣿⢿⣍⠙⠿⣶⣦⣄⡀⠀</text>
+<text x="110" y="414" fill="#665c54" font-size="16" font-weight="800" text-anchor="start">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⣿⡿⠛⢁⡈⠛⢿⣿⣦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="110" y="444" fill="#928374" font-size="16" font-weight="800" text-anchor="start">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠿⣿⣦⣤⣈⠁⢠⣴⣿⠿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="430" y="348" fill="#fe8019" font-size="19" font-weight="800" text-anchor="start">▾ Available Tools</text>
+<text x="430" y="386" fill="#928374" font-size="16" font-weight="700" text-anchor="start">browser:</text>
+<text x="575" y="386" fill="#ebdbb2" font-size="16" font-weight="700" text-anchor="start">browser_back, browser_click, browser_console, browser_get_images, …+6</text>
+<text x="430" y="416" fill="#928374" font-size="16" font-weight="700" text-anchor="start">clarify:</text>
+<text x="575" y="416" fill="#ebdbb2" font-size="16" font-weight="700" text-anchor="start">clarify</text>
+<text x="430" y="446" fill="#928374" font-size="16" font-weight="700" text-anchor="start">code_execution:</text>
+<text x="575" y="446" fill="#ebdbb2" font-size="16" font-weight="700" text-anchor="start">execute_code</text>
+<text x="430" y="476" fill="#928374" font-size="16" font-weight="700" text-anchor="start">file:</text>
+<text x="575" y="476" fill="#ebdbb2" font-size="16" font-weight="700" text-anchor="start">patch, read_file, search_files, write_file</text>
+<text x="430" y="506" fill="#928374" font-size="16" font-weight="700" text-anchor="start">web:</text>
+<text x="575" y="506" fill="#ebdbb2" font-size="16" font-weight="700" text-anchor="start">web_extract, web_search</text>
+<text x="430" y="548" fill="#fabd2f" font-size="18" font-weight="800" text-anchor="start">▸ Available Skills</text>
+<text x="635" y="548" fill="#928374" font-size="16" font-weight="700" text-anchor="start">(88) in 18 categories</text>
+<text x="430" y="584" fill="#ebdbb2" font-size="16" font-weight="700" text-anchor="start">77 tools · 88 skills · 1 MCP · /help for commands</text>
+<rect x="56" y="632" width="568" height="130" fill="#282828" stroke="#504945" rx="12"/>
+<text x="84" y="670" fill="#fe8019" font-size="17" font-weight="800" text-anchor="start">Original elements preserved</text>
+<text x="84" y="704" fill="#ebdbb2" font-size="16" font-weight="700" text-anchor="start">agent_name: Hermes Agent</text>
+<text x="84" y="730" fill="#ebdbb2" font-size="16" font-weight="700" text-anchor="start">prompt_symbol: ❯    response_label: ⚕ Hermes    tool_prefix: ┊</text>
+<rect x="656" y="632" width="568" height="130" fill="#282828" stroke="#504945" rx="12"/>
+<text x="684" y="670" fill="#fe8019" font-size="17" font-weight="800" text-anchor="start">Completion menu</text>
+<rect x="684" y="694" width="500" height="42" fill="#3c3836" rx="8"/>
+<text x="706" y="721" fill="#ebdbb2" font-size="16" font-weight="700" text-anchor="start">/skin gruvbox-dark-hermes</text>
+<text x="990" y="721" fill="#ebdbb2" font-size="16" font-weight="500" text-anchor="start">activate colorway</text>
+<rect x="56" y="790" width="1168" height="82" fill="#282828" stroke="#504945" rx="12"/>
+<text x="84" y="826" fill="#fe8019" font-size="17" font-weight="800" text-anchor="start">Gruvbox Dark color roles</text>
+<rect x="84" y="842" width="96" height="20" fill="#1d2021" stroke="#504945" rx="4"/>
+<rect x="196" y="842" width="96" height="20" fill="#282828" stroke="#504945" rx="4"/>
+<rect x="308" y="842" width="96" height="20" fill="#3c3836" stroke="#504945" rx="4"/>
+<rect x="420" y="842" width="96" height="20" fill="#665c54" stroke="#504945" rx="4"/>
+<rect x="532" y="842" width="96" height="20" fill="#928374" stroke="#504945" rx="4"/>
+<rect x="644" y="842" width="96" height="20" fill="#ebdbb2" stroke="#504945" rx="4"/>
+<rect x="756" y="842" width="96" height="20" fill="#fabd2f" stroke="#504945" rx="4"/>
+<rect x="868" y="842" width="96" height="20" fill="#fe8019" stroke="#504945" rx="4"/>
+<rect x="980" y="842" width="96" height="20" fill="#b8bb26" stroke="#504945" rx="4"/>
+<rect x="1092" y="842" width="96" height="20" fill="#fb4934" stroke="#504945" rx="4"/>
+<text x="58" y="888" fill="#bdae93" font-size="16" font-weight="700" text-anchor="start">gpt-5.5 · Nous Research · /Users/nick/projects · ready</text>
+</svg>
